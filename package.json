@@ -1,0 +1,22 @@
+{
+  "name": "youtube-ai-clip-maker",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "extension",
+    "companion"
+  ],
+  "scripts": {
+    "dev:extension": "npm run dev --workspace=extension",
+    "dev:companion": "npm run dev --workspace=companion",
+    "build:extension": "npm run build --workspace=extension",
+    "build:companion": "npm run build --workspace=companion",
+    "install:extension": "npm install --workspace=extension",
+    "install:companion": "npm install --workspace=companion"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "packageManager": "npm@10.8.0"
+}

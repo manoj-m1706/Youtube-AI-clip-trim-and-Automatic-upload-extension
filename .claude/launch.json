@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "popup-preview",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["http-server", "scripts/popup-preview", "-p", "3001", "-c-1"],
+      "port": 3001
+    }
+  ]
+}
